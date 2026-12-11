@@ -18,7 +18,7 @@ const DATA={
   "0086472155": {"nama": "Moch Fachry Adhary", "kelas": "XII-G", "nilai": 93},
   "0097273899": {"nama": "Muhammad Hidayat Tulloh", "kelas": "XII-G", "nilai": 91},
   "0083169155": {"nama": "Niken Ayudia Samudra", "kelas": "XII-G", "nilai": 93},
-  "0089732810": {"nama": "Novieta Putri Santoso", "kelas": "XII-G", "nilai": 92},
+  "0089732810": {"nama": "Novieta Putri Santoso", "kelas": "XII-G", "nilai": 93},
   "0099556995": {"nama": "Putri Kinanti", "kelas": "XII-G", "nilai": 93},
   "0087473000": {"nama": "Raihan Ibrahim", "kelas": "XII-G", "nilai": 91},
   "0089909032": {"nama": "Riska Pandini", "kelas": "XII-G", "nilai": 93},
