@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Nilai Raport Sosiologi Sementara</title>
+<meta name="claude:search" content="Aplikasi cek nilai raport Sosiologi sementara untuk siswa kelas XII-G. Siswa memasukkan NISN lalu melihat sapaan, kelas, dan nilai. Tampilan mobile potret, mirip portal nilai sekolah.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--tx:#1b2433;--mut:#5d6b82;--pri:#2457d6;--ok:#0f8a5f;--bd:#d8e0ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151f;--card:#19212f;--tx:#e8edf6;--mut:#97a5bd;--pri:#6b94ff;--ok:#3ccf98;--bd:#2c3850}}
+:root[data-theme="dark"]{--bg:#10151f;--card:#19212f;--tx:#e8edf6;--mut:#97a5bd;--pri:#6b94ff;--ok:#3ccf98;--bd:#2c3850}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;justify-content:center}
+.wrap{width:100%;max-width:440px;padding:20px 16px 32px}
+header{text-align:center;margin:12px 0 20px}
+header .ic{font-size:40px}
+h1{font-size:20px;margin:6px 0 4px}
+header p{margin:0;color:var(--mut);font-size:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+label{font-size:14px;font-weight:600}
+input{width:100%;margin:8px 0 12px;padding:14px;font-size:18px;border:1.5px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);letter-spacing:1px}
+input:focus{outline:2px solid var(--pri);border-color:var(--pri)}
+button{width:100%;padding:14px;font-size:16px;font-weight:600;border:0;border-radius:12px;background:var(--pri);color:#fff;cursor:pointer}
+#hasil{margin-top:16px}
+.hello{font-size:16px;line-height:1.5}
+.nilai{text-align:center;margin:16px 0 8px}
+.nilai .n{font-size:64px;font-weight:800;color:var(--ok);line-height:1}
+.nilai .l{color:var(--mut);font-size:13px;margin-top:6px}
+.note{font-size:14px;line-height:1.5;color:var(--mut);border-top:1px solid var(--bd);padding-top:12px;margin-top:12px}
+.note a{color:var(--pri);font-weight:600}
+.err{color:#d6342f;font-size:15px;line-height:1.5}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:20px}
+</style></head><body>
+<div class="wrap">
+<header><div class="ic">📘</div><h1>Nilai Raport Sosiologi Sementara</h1><p>Masukkan NISN untuk melihat nilaimu</p></header>
+<div class="card">
+<label for="nisn">NISN</label>
+<input id="nisn" type="text" inputmode="numeric" maxlength="10" placeholder="Contoh: 0012345678" autocomplete="off">
+<button id="cek">Lihat Nilai</button>
+<div id="hasil" aria-live="polite"></div>
+</div>
+<footer>Donny 2026</footer>
+</div>
+<script src="app.js"></script></body></html>
