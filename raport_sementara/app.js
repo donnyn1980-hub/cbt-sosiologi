@@ -21,7 +21,7 @@ const DATA={
   "0089732810": {"nama": "Novieta Putri Santoso", "kelas": "XII-G", "nilai": 93},
   "0099556995": {"nama": "Putri Kinanti", "kelas": "XII-G", "nilai": 93},
   "0087473000": {"nama": "Raihan Ibrahim", "kelas": "XII-G", "nilai": 91},
-  "0089909032": {"nama": "Riska Pandini", "kelas": "XII-G", "nilai": 93},
+  "0089909032": {"nama": "Riska Pandini", "kelas": "XII-G", "nilai": 94},
   "0095798616": {"nama": "Rufatul Fushiyah", "kelas": "XII-G", "nilai": 93},
   "0094681724": {"nama": "Shirin Balquez Maulida Mulyana", "kelas": "XII-G", "nilai": 94},
   "0087906726": {"nama": "Sifa Nurfadilah", "kelas": "XII-G", "nilai": 92},
