@@ -2,7 +2,7 @@
 const DATA={
   "0075702137": {"nama": "Aditya Kusuma Wardana", "kelas": "XII-G", "nilai": 91},
   "3096167508": {"nama": "Ailla Myiesha Bahri", "kelas": "XII-G", "nilai": 91},
-  "0098373960": {"nama": "Alfiana Damayanti", "kelas": "XII-G", "nilai": 91},
+  "0098373960": {"nama": "Alfiana Damayanti", "kelas": "XII-G", "nilai": 92},
   "0099758822": {"nama": "Alya Yulianti", "kelas": "XII-G", "nilai": 93},
   "0092660356": {"nama": "Anandia Rizky Ghinatry", "kelas": "XII-G", "nilai": 94},
   "0081663959": {"nama": "Ariel Ardiansah", "kelas": "XII-G", "nilai": 90},
@@ -25,7 +25,7 @@ const DATA={
   "0095798616": {"nama": "Rufatul Fushiyah", "kelas": "XII-G", "nilai": 93},
   "0094681724": {"nama": "Shirin Balquez Maulida Mulyana", "kelas": "XII-G", "nilai": 94},
   "0087906726": {"nama": "Sifa Nurfadilah", "kelas": "XII-G", "nilai": 92},
-  "0096630073": {"nama": "Sri Mulyani", "kelas": "XII-G", "nilai": 93},
+  "0096630073": {"nama": "Sri Mulyani", "kelas": "XII-G", "nilai": 94},
   "0085015332": {"nama": "Syifa Fitria Salsabilla", "kelas": "XII-G", "nilai": 93},
   "0086336271": {"nama": "Tegar Muhammad", "kelas": "XII-G", "nilai": 89},
   "0094308443": {"nama": "Tolandang Steven Gerald", "kelas": "XII-G", "nilai": 89},
