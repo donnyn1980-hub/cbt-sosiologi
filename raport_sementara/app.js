@@ -3,7 +3,7 @@ const DATA={
   "0075702137": {"nama": "Aditya Kusuma Wardana", "kelas": "XII-G", "nilai": 91},
   "3096167508": {"nama": "Ailla Myiesha Bahri", "kelas": "XII-G", "nilai": 91},
   "0098373960": {"nama": "Alfiana Damayanti", "kelas": "XII-G", "nilai": 91},
-  "0099758822": {"nama": "Alya Yulianti", "kelas": "XII-G", "nilai": 92},
+  "0099758822": {"nama": "Alya Yulianti", "kelas": "XII-G", "nilai": 93},
   "0092660356": {"nama": "Anandia Rizky Ghinatry", "kelas": "XII-G", "nilai": 94},
   "0081663959": {"nama": "Ariel Ardiansah", "kelas": "XII-G", "nilai": 90},
   "0082950420": {"nama": "Asya Syahfitri Suseno Putri", "kelas": "XII-G", "nilai": 93},
